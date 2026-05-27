@@ -8,6 +8,13 @@ $conn=mysqli_connect("localhost","root","","labella");
         <link rel="stylesheet" href="dashboard.css">
         </head>
         <body>
+            <div class="page-header">
+                <img src="banner.png" alt="La Bella Banner">
+                <div class="header-overlay">
+                    <h1>La Bella</h1>
+                    <!-- <p>Admin Dashboard</p> -->
+                </div>
+            </div>
         <div class="wrapper">
             <!--addinf sidebar-->
             <div class="sidebar">
